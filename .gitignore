@@ -1,0 +1,21 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Configurações locais da IDE
+.idea/
+
+# Arquivos de ambiente/segredos
+.env
+.env.*
+
+# Cache e cobertura de testes
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
